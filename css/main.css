@@ -136,7 +136,7 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 
 .bg-img{
   margin: 0;
-  padding: 8rem 4rem 0;
+  padding: clamp(8rem, 5vw, 10rem) clamp(4rem, 5vw, 6rem) ;
   text-align: center;
   background-image: url(../images/bg-header-mobile.png);
   background-position: top center;
@@ -333,7 +333,7 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 .site-footer .container{
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
-  justify-items: center;
+  justify-content: center;
   align-items: center;
   gap: 1rem;
 }
