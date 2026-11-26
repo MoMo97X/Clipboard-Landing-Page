@@ -92,7 +92,7 @@ a{
 /*# Component's #*/
 .btn{
   padding: clamp(0.75rem, 2vw, 1rem) clamp(1.5rem, 2.5vw, 2rem);
-  font-size: 1rem;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
   color: var(--White);
   border-radius: 2rem;
   cursor: pointer;
@@ -163,6 +163,7 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 /* # component # */
 
 /* ## start main ## */
+
 /* ### start header section ### */
 .hero-section .container{
   display: grid;
@@ -292,10 +293,6 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 .partners-section .partners__list figure{
   margin-block: 0.5rem;
 }
-
-/* .partners-section .partner-logo img{
-  width: 7rem;
-} */
 /* ### end Partners / Logos section ### */
 
 /* ### start Bottom CTA section ### */
