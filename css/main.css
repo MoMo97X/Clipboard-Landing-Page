@@ -117,13 +117,13 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 }
 
 .section-title{
-  font-size: 1.5rem;
+  font-size: calc(1.5rem, 2vw, 1.75rem);
   color: var(--Gray-700);
 }
 
 .section-description{
   color: var(--Gray-500);
-  font-size: 0.875rem;
+  font-size: clamp(0.875rem, 1.25vw, 1rem);
   line-height: 1.6;
 }
 
@@ -171,14 +171,14 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 }
 
 .hero-section .hero__title{
-  font-size: 1.8rem;
+  font-size: clamp(1.8rem, 2.25vw, 1.95rem);
   color: var(--Gray-700);
 }
 
 .hero-section  .hero__description{
   margin-block: 0 2rem;
   color: var(--Gray-500);
-  font-size: 0.875rem;
+  font-size: clamp(0.875rem, 1.25vw, 1rem);
   line-height: 1.6;
 }
 
@@ -271,12 +271,12 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 }
 
 .workflow__grid .workflow-item .workflow-item__title{
-  font-size: 1.35rem;
+  font-size: clamp(1.35rem, 2vw, 1.55rem);
   color: var(--Gray-700);
 }
 
 .workflow__grid .workflow-item .workflow-item__description{
-  font-size: 0.875rem;
+  font-size: clamp(0.875rem, 1.25vw, 1rem);
   color: var(--Gray-500);
   line-height: 1.6;
 }
@@ -297,12 +297,12 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 
 /* ### start Bottom CTA section ### */
 .cta-section .cta__title{
-  font-size: 1.5rem;
+  font-size: clamp(1.5rem, 2.25vw, 1.75rem);
   color: var(--Gray-700);
 }
 
 .cta-section .cta__description{
-  font-size: 0.875rem;
+  font-size: clamp(0.875rem, 1.25vw, 1rem);
   color: var(--Gray-500);
   line-height: 1.6;
 }
@@ -367,7 +367,7 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 }
 
 .site-footer .footer__socials i{
-  font-size: 1.5rem;
+  font-size: clamp(1.5rem, 2.25vw, 1.85rem);
   color: var(--Gray-700);
 }
 
@@ -383,7 +383,7 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 }
 /* ## end Footer ## */
 
-/* attribution section */
+/* ## attribution section ## */
   .attribution {
     font-size: min(calc(0.25rem + 1.25vw), 5rem);
     text-align: center;
