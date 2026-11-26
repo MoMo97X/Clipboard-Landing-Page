@@ -39,6 +39,7 @@ html{
   --black: #000000;
   --Gray-700: #4c545d;
   --Gray-500: #9fabb2;
+  --ft-bg: #f6f7f8;
 }
 
 body{
@@ -61,8 +62,7 @@ a{
 }
 
 .container{
-  padding-block: 2.5rem;
-  padding-inline: 2.5rem;
+  padding: clamp(2.5rem, 2.25vw, 3rem);
   margin-inline: auto;
   text-align: center;
 }
@@ -330,7 +330,7 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 
 /* ## start Footer ## */
 .site-footer{
-  background-color: #f6f7f8;
+  background-color: var(--ft-bg);
 }
 
 .site-footer .container{
@@ -388,10 +388,11 @@ box-shadow: 0 0.313rem 0.75rem  0 var(--Blue-100-shade);
 
 /* attribution section */
   .attribution {
-    font-size: 0.6875rem;
+    font-size: min(calc(0.25rem + 1.25vw), 5rem);
     text-align: center;
   }
 
   .attribution .web-site {
+    font-family: jam-semiBold,Arial, Helvetica, sans-serif;
     color: var(--Green-500);
   }

@@ -30,20 +30,12 @@
       <!-- Section 1: Hero -->
       <header class="hero-section">
         <div class="container">
-          <!-- <figure class="hero__logo-wrapper">
-            <img
-              class="hero__logo"
-              src="images/logo.svg"
-              alt=""
-              aria-hidden="true"
-            />
-          </figure> -->
           <h1 class="hero__title">A history of everything you copy</h1>
           <p class="hero__description">
             Clipboard allows you to track and organize everything you copy.
             Instantly access your clipboard on all your devices.
           </p>
-          <nav class="hero__actions">
+          <nav class="hero__actions" aria-label="Hero navigation actions">
             <a href="#" role="button" class="btn btn--primary">
               Download for iOS</a
             >
@@ -103,7 +95,7 @@
         <div class="container">
           <h2 class="section-title">Access Clipboard anywhere</h2>
           <p class="section-description">
-            Whether you’re on the go, or at your computer, you can access all
+            Whether you're on the go, or at your computer, you can access all
             your Clipboard snippets in a few simple clicks.
           </p>
           <figure class="device-sync__media">
@@ -122,7 +114,7 @@
         <div class="container">
           <h2 class="section-title">Supercharge your workflow</h2>
           <p class="section-description">
-            We’ve got the tools to boost your productivity.
+            We've got the tools to boost your productivity.
           </p>
 
           <div class="workflow__grid">
@@ -179,7 +171,7 @@
       <!-- Section 6: Partners / Logos -->
       <aside class="partners-section">
         <div class="container">
-          <ul class="partners__list">
+          <ul class="partners__list" aria-label="Partners list">
             <li>
               <figure class="partner-logo">
                 <img src="images/logo-google.png" alt="" aria-hidden="true" />
@@ -225,7 +217,7 @@
             Available for free on the App Store. Download for Mac or iOS, sync
             with iCloud and you’re ready to start adding to your clipboard.
           </p>
-          <nav class="cta__actions">
+          <nav class="cta__actions" aria-label="CTA actions">
             <a href="#" role="button" class="btn btn--primary"
               >Download for iOS</a
             >
@@ -243,38 +235,44 @@
         <figure class="footer__logo-wrapper">
           <img src="images/logo.svg" alt="" class="footer__logo" />
         </figure>
-        <nav class="footer__nav">
-          <ul class="footer__menu">
-            <li><a href="#" role="icon" class="footer__link"> FAQs</a></li>
-            <li><a href="#" role="icon" class="footer__link">Contact Us</a></li>
-            <li>
-              <a href="#" role="icon" class="footer__link">Privacy Policy</a>
-            </li>
-            <li><a href="#" role="icon" class="footer__link">Press Kit</a></li>
-            <li>
-              <a href="#" role="icon" class="footer__link"> Install Guide</a>
-            </li>
-          </ul>
-        </nav>
-        <nav class="footer__socials">
-          <a href="#" class="social-icon"
-            ><i class="fa-brands fa-square-facebook"></i
+        <ul class="footer__menu" aria-label="Footer nav">
+          <li><a href="#" class="footer__link"> FAQs</a></li>
+          <li><a href="#" class="footer__link">Contact Us</a></li>
+          <li>
+            <a href="#" class="footer__link">Privacy Policy</a>
+          </li>
+          <li><a href="#" class="footer__link">Press Kit</a></li>
+          <li>
+            <a href="#" class="footer__link"> Install Guide</a>
+          </li>
+        </ul>
+        <ul class="footer__socials" aria-label="Footer socials">
+          <a
+            href="https://facebook.com"
+            class="social-icon"
+            aria-label="go to facebook page"
+            ><i class="fa-brands fa-square-facebook" aria-hidden="true"></i
           ></a>
-          <a href="#" class="social-icon">
-            <i class="fa-brands fa-x-twitter"></i>
+          <a href="https://x.com" class="social-icon" aria-label="go to X page">
+            <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
           </a>
-          <a href="#" class="social-icon"
-            ><i class="fa-brands fa-instagram"></i
+          <a
+            href="https://instagram.com"
+            class="social-icon"
+            aria-label="go to instagram page"
+            ><i class="fa-brands fa-instagram" aria-hidden="true"></i
           ></a>
-        </nav>
+        </ul>
+      </div>
+      <div class="attribution">
+        Challenge by
+        <a class="web-site" href="https://www.frontendmentor.io?ref=challenge"
+          >Frontend Mentor</a
+        >. Coded by
+        <a class="web-site" href="https://www.frontendmentor.io/profile/MoMo97X"
+          >Muhammed Arrujbani</a
+        >.
       </div>
     </footer>
-
-    <div class="attribution">
-      Challenge by
-      <a class="web-site" href="https://www.frontendmentor.io?ref=challenge"
-        >Frontend Mentor</a
-      >. Coded by <a href="#">Your Name Here</a>.
-    </div>
   </body>
 </html>
